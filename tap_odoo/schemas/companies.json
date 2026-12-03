@@ -1,0 +1,201 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "all_child_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "bank_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "child_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "city": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "company_details": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "country_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "country_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "email": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "has_vat": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "parent_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_path": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "phone": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "root_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "sequence": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "state_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "street": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "street2": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "vat": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "website": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "zip": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "active": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "full_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

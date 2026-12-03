@@ -1,0 +1,112 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "active": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "credit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "debit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "line_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "plan_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "root_plan_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "vendor_bill_count": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

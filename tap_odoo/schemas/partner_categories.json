@@ -1,0 +1,70 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "active": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "child_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "parent_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_path": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "partner_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

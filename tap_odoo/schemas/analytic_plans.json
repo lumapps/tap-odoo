@@ -1,0 +1,105 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "account_count": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "account_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "children_count": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "children_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "complete_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "default_applicability": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "description": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "parent_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_path": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "root_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

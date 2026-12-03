@@ -1,0 +1,63 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "company_currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "inverse_company_rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

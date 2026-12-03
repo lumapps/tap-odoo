@@ -1,0 +1,63 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "active": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "applicability": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "balance_negate": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "country_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

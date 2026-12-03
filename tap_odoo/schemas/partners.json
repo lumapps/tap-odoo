@@ -1,0 +1,302 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "address": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "address_inline": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "bank_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "category_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "child_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "city": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "commercial_company_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "commercial_partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "complete_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "contact_address": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "contact_address_inline": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "country_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "country_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "email": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "email_formatted": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "employee": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "function": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "has_vat": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "industry_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "is_company": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_public": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "lang": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "parent_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "partner_share": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "phone": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "ref": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "same_vat_partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "state_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "street": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "street2": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "type_address_label": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "vat": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "vat_label": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "website": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "zip": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}
