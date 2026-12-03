@@ -1,0 +1,126 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "amount": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "auto_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "category": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "fiscal_year_search": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "general_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "journal_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "product_category": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "product_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "ref": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "unit_amount": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

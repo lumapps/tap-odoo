@@ -1,0 +1,103 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "country_group_codes": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "country_group_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "image_url": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name_position": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "phone_code": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "state_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "state_required": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "vat_label": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "zip_applicability": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

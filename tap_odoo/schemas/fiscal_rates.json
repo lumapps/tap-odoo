@@ -1,0 +1,49 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "date_from": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "related_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

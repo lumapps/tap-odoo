@@ -1,0 +1,49 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "country_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

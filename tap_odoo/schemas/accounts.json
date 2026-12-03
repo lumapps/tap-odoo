@@ -1,0 +1,245 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "account_type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "active": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "code_mapping_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "code_path": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "code_store": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "company_currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_fiscal_country_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "company_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "current_balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "description": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "include_initial_balance": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "internal_group": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name_path": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "non_trade": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "note": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "opening_balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "opening_credit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "opening_debit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "parent_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_path": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "placeholder_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "reconcile": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "related_taxes_amount": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "root_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tag_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "used": {
+            "type": [
+                "null",
+                "boolean",
+                "boolean"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}
