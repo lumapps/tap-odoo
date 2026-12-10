@@ -1,0 +1,662 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "account_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "account_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "account_root_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "account_type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "allowed_uom_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "amount_currency": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_residual": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_residual_currency": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "analytic_line_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "cogs_origin_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "commercial_partner_country": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "consolidation_balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "consolidation_credit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "consolidation_currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "consolidation_debit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "consolidation_rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "count_reconciled_lines": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "count_reconciled_lines_excluding_exchange_diff": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "credit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "cumulated_balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "currency_rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "date_maturity": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "debit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "deductible_percentage": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "discount": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "discount_allocation_dirty": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "discount_amount_currency": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "discount_balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "discount_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "display_type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "document_tax_mode": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "epd_dirty": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "exchange_move_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "first_reconciled_lines_excluding_exchange_diff_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "first_reconciled_lines_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "fiscal_position_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "full_reconcile_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "group_tax_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "has_invalid_analytics": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "invoice_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "is_account_reconcile": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_imported": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_refund": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_same_currency": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_storno": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "journal_group_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "journal_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "label": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "matched_credit_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "matched_debit_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "matching_number": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "move_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "move_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "move_type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "no_followup": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "open_on": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "parent_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "parent_state": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "payment_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "payment_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "price_subtotal": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "price_total": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "price_unit": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "product_category_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "product_uom_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "quantity": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "reconcile_model_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "reconciled": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "reconciled_lines_excluding_exchange_diff_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "reconciled_lines_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "ref": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "residual_at_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "residual_currency_at_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "search_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "sequence": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "statement_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "statement_line_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_base_amount": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "tax_calculation_rounding_method": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "tax_group_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_line_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_repartition_line_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_tag_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

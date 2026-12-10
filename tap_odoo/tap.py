@@ -48,20 +48,24 @@ class TapOdoo(Tap):
             A list of discovered streams.
         """
         return [
-            # streams.AccountTagsStream(self),
-            # streams.AccountsStream(self),
-            # streams.AnalyticAccountsStream(self),
-            # streams.AnalyticLinesStream(self),
-            # streams.AnalyticPlansStream(self),
-            # streams.CompaniesStream(self),
-            # streams.CurrencyRatesStream(self),
-            # streams.FiscalRatesStream(self),
-            # streams.CountriesStream(self),
-            # streams.StatesStream(self),
-            # streams.CountryGroupsStream(self),
+            streams.AccountTagsStream(self),
+            streams.AccountsStream(self),
+            streams.AnalyticAccountsStream(self),
+            streams.AnalyticLinesStream(self),
+            streams.AnalyticPlansStream(self),
+            streams.CompaniesStream(self),
+            streams.CurrencyRatesStream(self),
+            streams.FiscalRatesStream(self),
+            streams.CountriesStream(self),
+            streams.StatesStream(self),
+            streams.CountryGroupsStream(self),
             streams.PartnersStream(self),
-            # streams.PartnerCategoriesStream(self),
-            # streams.PartnerIndustriesStream(self),
+            streams.PartnerCategoriesStream(self),
+            streams.PartnerIndustriesStream(self),
+            streams.AccountMovesStream(self),
+            streams.AccountMoveLinesStream(self),
+            streams.AccountJournalsStream(self),
+            streams.CurrenciesStream(self),
         ]
 
 if __name__ == "__main__":

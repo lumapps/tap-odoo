@@ -19,6 +19,36 @@ class AccountsStream(OdooStream):
     order = "write_date asc, id"
     schema: ClassVar[StreamSchema] = StreamSchema(SCHEMAS_DIR)
     
+class AccountMovesStream(OdooStream):
+    """Define custom stream."""
+
+    name = "account_moves"
+    path = "/json/2/account.move/search_read"
+    primary_keys = ("id",)
+    replication_key = "write_date"
+    order = "write_date asc, id"
+    schema: ClassVar[StreamSchema] = StreamSchema(SCHEMAS_DIR)
+
+class AccountMoveLinesStream(OdooStream):
+    """Define custom stream."""
+
+    name = "account_move_lines"
+    path = "/json/2/account.move.line/search_read"
+    primary_keys = ("id",)
+    replication_key = "write_date"
+    order = "write_date asc, id"
+    schema: ClassVar[StreamSchema] = StreamSchema(SCHEMAS_DIR)
+
+class AccountJournalsStream(OdooStream):
+    """Define custom stream."""
+
+    name = "account_journals"
+    path = "/json/2/account.journal/search_read"
+    primary_keys = ("id",)
+    replication_key = "write_date"
+    order = "write_date asc, id"
+    schema: ClassVar[StreamSchema] = StreamSchema(SCHEMAS_DIR)
+
 class CompaniesStream(OdooStream):
     """Define custom stream."""
 
@@ -64,6 +94,16 @@ class FiscalRatesStream(OdooStream):
 
     name = "fiscal_rates"
     path = "/json/2/account.account.fiscal.rate/search_read"
+    primary_keys = ("id",)
+    replication_key = "write_date"
+    order = "write_date asc, id"
+    schema: ClassVar[StreamSchema] = StreamSchema(SCHEMAS_DIR)
+
+class CurrenciesStream(OdooStream):
+    """Define custom stream."""
+
+    name = "currencies"
+    path = "/json/2/res.currency/search_read"
     primary_keys = ("id",)
     replication_key = "write_date"
     order = "write_date asc, id"

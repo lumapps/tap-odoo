@@ -4,7 +4,6 @@
         "active": {
             "type": [
                 "null",
-                "boolean",
                 "boolean"
             ]
         },
