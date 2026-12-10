@@ -1,0 +1,363 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "accounting_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "available_invoice_template_pdf_report_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "available_payment_method_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "bank_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "bank_account_number": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "bank_bic": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "bank_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "bank_statements_source": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "country_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "current_statement_balance": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "default_account_active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "default_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "default_account_type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "entries_count": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "has_entries": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "has_invalid_statements": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "has_ledger": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "has_posted_entries": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "has_sequence_holes": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "has_statement_lines": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "has_unhashed_entries": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "id": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "inbound_payment_method_line_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "incoming_einvoice_notification_email": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_reference_model": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_reference_type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "is_self_billing": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "journal_group_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "last_statement_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "loss_account_active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "loss_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name_placeholder": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "non_deductible_account_active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "non_deductible_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "outbound_payment_method_line_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "payment_sequence": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "profit_account_active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "profit_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "refund_sequence": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "restrict_mode_hash_table": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "selected_payment_method_codes": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "sequence": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "suspense_account_active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "suspense_account_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

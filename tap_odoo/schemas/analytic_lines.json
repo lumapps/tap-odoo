@@ -15,6 +15,13 @@
                 "number"
             ]
         },
+        "analytic_profitability": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
         "auto_account_id": {
             "type": [
                 "null",
@@ -53,7 +60,6 @@
         "fiscal_year_search": {
             "type": [
                 "null",
-                "boolean",
                 "boolean"
             ]
         },
@@ -70,6 +76,13 @@
             ]
         },
         "journal_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "move_line_id": {
             "type": [
                 "null",
                 "boolean",

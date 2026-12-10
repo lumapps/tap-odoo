@@ -4,7 +4,6 @@
         "active": {
             "type": [
                 "null",
-                "boolean",
                 "boolean"
             ]
         },
@@ -18,7 +17,6 @@
         "balance_negate": {
             "type": [
                 "null",
-                "boolean",
                 "boolean"
             ]
         },

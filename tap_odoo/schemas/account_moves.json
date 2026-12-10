@@ -1,0 +1,699 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "always_tax_exigible": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "amount_residual": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_residual_signed": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_tax": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_tax_signed": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_total": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_total_in_currency_signed": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_total_signed": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_untaxed": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_untaxed_in_currency_signed": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "amount_untaxed_signed": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "auto_post": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "auto_post_origin_id": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "auto_post_until": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "commercial_partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "company_price_include": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "company_vat_disabled": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "country_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "currency_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "delivery_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "direction_sign": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "document_tax_mode": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "expected_currency_rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "highest_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "inalterable_hash": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "incoterm_location": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_currency_rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "invoice_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_date_due": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_filter_type_domain": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_has_outstanding": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "invoice_incoterm_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "invoice_incoterm_placeholder": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_line_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "invoice_origin": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_partner_display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_payment_term_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "invoice_source_email": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "invoice_user_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "invoice_vendor_bill_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "is_being_sent": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_exact_move_duplicate": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_manually_modified": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_move_sent": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_self_billing": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "is_storno": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "journal_company_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "journal_group_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "journal_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "line_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "made_sequence_gap": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "matched_payment_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "move_sent_values": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "move_type": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "name_placeholder": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "need_cancel_request": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "next_payment_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "no_followup": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "origin_payment_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "partner_bank_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "partner_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "partner_shipping_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "payment_count": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "payment_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "payment_reference": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "payment_state": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "posted_before": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "preferred_payment_method_line_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "reconciled_payment_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "ref": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "reversal_move_count": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "reversal_move_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "reversed_entry_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "review_state": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "secure_sequence_number": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "secured": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "sequence_number": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "sequence_prefix": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "state": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "statement_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "statement_line_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "statement_line_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "status_in_payment": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "suitable_journal_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_calculation_rounding_method": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "tax_cash_basis_created_move_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_cash_basis_origin_move_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_cash_basis_rec_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_country_code": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "tax_country_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "tax_lock_date_message": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "taxable_supply_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "type_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "user_id": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}

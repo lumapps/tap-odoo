@@ -1,0 +1,151 @@
+{
+    "additionalProperties": false,
+    "properties": {
+        "active": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "currency_subunit_label": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "currency_unit_label": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "decimal_places": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "display_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "display_rounding_warning": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "fiscal_country_codes": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "full_name": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "id": {
+            "type": [
+                "integer"
+            ]
+        },
+        "inverse_rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "is_current_company_currency": {
+            "type": [
+                "null",
+                "boolean"
+            ]
+        },
+        "iso_numeric": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "name": {
+            "type": [
+                "null",
+                "boolean",
+                "integer"
+            ]
+        },
+        "position": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "rate": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "rate_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "rate_ids": {
+            "type": [
+                "null",
+                "boolean",
+                "array"
+            ]
+        },
+        "rate_string": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "rounding": {
+            "type": [
+                "null",
+                "boolean",
+                "number"
+            ]
+        },
+        "symbol": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        },
+        "write_date": {
+            "type": [
+                "null",
+                "boolean",
+                "string"
+            ]
+        }
+    },
+    "type": [
+        "null",
+        "object"
+    ]
+}
