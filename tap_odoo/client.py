@@ -39,7 +39,7 @@ class OdooStream(RESTStream):
     # Update this value if necessary or override `get_new_paginator`.
     next_page_token_jsonpath = "$.next_page"  # ruff:ignore[hardcoded-password-string]
 
-    page_size = 5000
+    page_size = 1000
     order = None
     schema = StreamSchema(SCHEMAS_DIR)
 
@@ -96,7 +96,6 @@ class OdooStream(RESTStream):
 
         data["offset"] = next_page_token
         data["limit"] = self.page_size
-        data["fields"] = list(self.schema["properties"].keys())
         data["order"] = self.order
         return data
 
