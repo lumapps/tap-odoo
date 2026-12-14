@@ -1,5 +1,5 @@
 {
-    "additionalProperties": false,
+    "additionalProperties": true,
     "properties": {
         "always_tax_exigible": {
             "type": [
